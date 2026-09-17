@@ -1,11 +1,11 @@
 **Current projects:**
 
+Creating disturbance rejection and disturbance observance software for Purdue Space Program Active Controls
+
+**Prior projects**
 Using RedBack to do spectral analysis on type Ib/Ic supernovae 
 
-Creating systems for Purdue Space Program Active Controls
-
-Crater Generation software for Purdue Lunabotics
-
+Crater generation and detection for Purdue Lunabotics
 
 **Languages:**
 
