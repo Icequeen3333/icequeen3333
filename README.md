@@ -1,6 +1,6 @@
 **Current projects:**
 
-Creating disturbance rejection and disturbance observance software for Purdue Space Program Active Controls
+Creating disturbance rejection and disturbance observance software, and engine controls for Purdue Space Program Active Controls
 
 **Prior projects**
 Using RedBack to do spectral analysis on type Ib/Ic supernovae 
@@ -9,18 +9,4 @@ Crater generation and detection for Purdue Lunabotics
 
 **Languages:**
 
-Python, React, HTML, Javascript, Java, C++
-<!--
-**Icequeen3333/icequeen3333** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Python, React, HTML, Javascript, Java, C++, Matlab/Simulink
